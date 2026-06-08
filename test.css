@@ -1,0 +1,54 @@
+/* 画面全体（body）の背景色と文字の色設定 */
+body {
+    background-color: #c6e3fb; 
+    font-family: sans-serif;   /* すっきりしたフォント */
+    width: 80%;
+    padding: 10px;
+    margin: 100px auto;
+    text-align: center;
+
+}
+
+/* 見出し（h1一番太い）の色と位置設定 */
+h1 {
+    color: #ff5c21; /* オレンジ色 */
+    text-align: center; /* 真ん中寄せ */
+    /* 太さ3px、一本線(solid)、オレンジ色(#ff4500)の線を下に引く */
+    border-bottom: 3px solid #ff4500;
+    font-weight: bold; /* 文字も太字にする */
+    /* 線と文字の間を少しあける（お好みで） */
+    padding-bottom: 10px;
+    margin: 20px;
+}
+
+/* 段落（p）の文字サイズ設定 */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/*謎*/
+/* 画面の横幅いっぱいの「のぞき窓」を作る */
+.carousel-window {
+    width: 100%;
+    overflow: hidden; /* 窓からはみ出た画像は見えなくする */
+}
+
+/* 画像を連結して長い「列車」にする */
+.image-lane {
+    display: flex;
+    width: max-content; /* 中身の画像に合わせて横幅を自動で広げる */
+}
+
+.image-lane img {
+    width: 250px; /* 画像のサイズを固定 */
+    flex-shrink: 0; /* 重要：画面が狭くても画像が潰れないようにする */
+    margin-right: 20px; /* 画像同士の隙間 */
+}
+
+span {
+    /* 黄色の蛍光ペン風（下半分だけ色をつける技） */
+    background: linear-gradient(transparent 60%, #ffff00 60%);
+    font-weight: bold; /* 文字も太字にする */
+}
