@@ -52,3 +52,14 @@ span {
     background: linear-gradient(transparent 60%, #ffff00 60%);
     font-weight: bold; /* 文字も太字にする */
 }
+
+#text-btn {
+    background: none;       /* 背景色を透明にする */
+    border: none;           /* 枠線を消す */
+    padding: 0;             /* 内側の余白をゼロにする */
+    color: #ff4500;         /* 文字の色（お好みで） */
+    font-size: 18px;        /* 文字の大きさ（お好みで） */
+    font-weight: bold;      /* 文字を太字にする */
+    
+    cursor: pointer;        /* 【重要】マウスを乗せたときに「指マーク☝」にする */
+}
