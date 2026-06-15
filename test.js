@@ -28,3 +28,16 @@ function anim() {
 
 anim();
 
+// 1. ボタンと答えの要素を、それぞれピンポイントで捕まえる
+const quizBtn = document.getElementById('quiz-btn');
+const quizAnswer = document.getElementById('quiz-answer');
+
+// 2. ボタンがクリックされた（click）ときの命令
+quizBtn.addEventListener('click', () => {
+    
+    // 答えに付いていた「hidden（隠す）」というクラスを削除する！
+    quizAnswer.classList.remove('hidden');
+    
+    // 用が済んだので「答えを見る」ボタンは画面から消し去る
+    quizBtn.style.display = 'none';
+});
